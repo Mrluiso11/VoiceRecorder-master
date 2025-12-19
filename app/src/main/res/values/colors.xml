@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="Encabezado">#2ECC71</color>
+    <color name="progress_color">#FF0000</color> <!-- Rojo para el progreso -->
+    <color name="background_color">#E0E0E0</color> <!-- Gris claro para el fondo -->
+    <color name="gray">#CCCCCC</color> <!-- Color gris para el fondo -->
+    <color name="blue">#2196F3</color> <!-- Color azul para el progreso -->
+
+</resources>

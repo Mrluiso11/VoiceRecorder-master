@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    tools:context=".MainActivity">
+
+    <!-- Botón de reproducción -->
+    <TableRow
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="10sp"
+        android:paddingBottom="10dp">
+
+        <ImageButton
+            android:id="@+id/play_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/baseline_stop_2"
+            android:src="@drawable/ic_play" />
+
+        <LinearLayout
+            android:layout_width="323dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:paddingTop="10dp">
+
+            <TextView
+                android:id="@+id/lbl_name"
+                android:layout_width="327dp"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:text="recording-2024-06-17-21-22-22..."
+                android:textColor="@color/black"
+                android:textColorLink="@color/black"
+                android:textSize="15sp" />
+
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/lbl_fecha"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="6dp"
+                    android:text="feha"
+                    android:textColor="@color/black"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/lbl_hora"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="10dp"
+                    android:text="hora"
+                    android:textColor="@color/black"
+                    android:textColorLink="@color/black"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/lbl_duration"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingLeft="10dp"
+                    android:paddingEnd="8dp"
+                    android:text="00:07"
+                    android:textColor="@color/black"
+                    android:textColorLink="@color/black"
+                    android:textSize="15sp" />
+            </TableRow>
+
+        </LinearLayout>
+    </TableRow>
+
+    <!-- Texto del nombre del archivo -->
+
+    <!-- Texto de la duración del archivo -->
+</androidx.constraintlayout.widget.ConstraintLayout>

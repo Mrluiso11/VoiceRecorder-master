@@ -1,0 +1,39 @@
+<!-- res/drawable/custom_progressbar.xml -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fondo del círculo -->
+    <item android:id="@android:id/background">
+        <shape
+            android:shape="ring"
+            android:innerRadiusRatio="2.3"
+            android:thicknessRatio="14"
+            android:useLevel="false">
+            <solid android:color="@android:color/transparent" />
+            <stroke
+                android:width="6dp"
+                android:color="@color/gray" />
+            <size
+                android:width="90dp"
+                android:height="90dp" />
+        </shape>
+    </item>
+    <!-- Progreso del círculo -->
+    <item android:id="@android:id/progress">
+        <rotate
+            android:fromDegrees="90"
+            android:toDegrees="90">
+        <shape
+            android:shape="ring"
+            android:innerRadiusRatio="2.3"
+            android:thicknessRatio="14"
+            android:useLevel="true">
+            <solid android:color="@color/blue" />
+            <stroke
+                android:width="6dp"
+                android:color="@color/white" />
+            <size
+                android:width="90dp"
+                android:height="90dp" />
+        </shape>
+    </rotate>
+</item>
+    </layer-list>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">VoiceRecorder</string>
+    <string name="titulo">Grabador de audio</string>
+    <string name="titulo2">Grabaciones</string>
+    <string name="texto1">Preciona Para Grabar</string>
+    <string name="texto2">Grabando</string>
+    <string name="texto3">Pausa</string>
+</resources>
